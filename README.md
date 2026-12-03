@@ -13,7 +13,7 @@ Before that: 6 years as a product manager in large-scale B2C and fintech — Sbe
 
 - I build with AI agents instead of a traditional dev team: I write the specs, set priorities, review the code and own every release.
 - My toolkit: **Claude** as a sparring partner for product, design and code review; **Cursor** and **Grok** as coding agents.
-- I experiment with agent harnesses — e.g. a presentation-generation agent on the Claude Code harness running the DeepSeek V4 Flash model.
+- I experiment with agent harnesses — e.g. a presentation-generation agent on the Claude Code harness running the DeepSeek Flash model.
 - Decisions by metrics: retention, funnels, unit economics.
 - Small releases, real users, fast feedback.
 
